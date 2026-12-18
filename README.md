@@ -1,6 +1,6 @@
 # First Paycheck: One Line
 
-[![make.fun bounty](https://make.fun/badge/u-destro82d-first-paycheck-one-line-18610f92.svg)](https://make.fun/competitions/u-destro82d-first-paycheck-one-line-18610f92)
+[![make.fun](https://make.fun/badge/u-destro82d-first-paycheck-one-line-18610f92.svg)](https://make.fun/bounty/u-destro82d-first-paycheck-one-line-18610f92?utm_source=github&utm_medium=readme&utm_campaign=u-destro82d-first-paycheck-one-line-18610f92)
 [![rank](https://make.fun/badge/u-destro82d-first-paycheck-one-line-18610f92/janiyabautista613/first-paycheck-dec18/rank.svg)](https://make.fun/competitions/u-destro82d-first-paycheck-one-line-18610f92)
 [![reward](https://make.fun/badge/u-destro82d-first-paycheck-one-line-18610f92/janiyabautista613/first-paycheck-dec18/reward.svg)](https://make.fun/competitions/u-destro82d-first-paycheck-one-line-18610f92)
 
